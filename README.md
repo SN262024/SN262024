@@ -282,7 +282,7 @@ flowchart LR
 <div align="center">
 
   <a href="https://github.com/SN262024">
-    <img src="https://github-profile-trophy.vercel.app/?username=SN262024&theme=tokyonight&no-frame=true&no-bg=false&row=1&column=6" alt="GitHub Trophies" width="100%" />
+    <img src="https://github-trophies.vercel.app/?username=SN262024&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" width="100%" />
   </a>
 
   <br/><br/>
@@ -304,7 +304,7 @@ flowchart LR
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SN262024&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=FFFFFF&area=true&hide_border=false" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SN262024&theme=tokyonight" alt="Contribution Activity Graph" width="100%" />
 
 </div>
 
