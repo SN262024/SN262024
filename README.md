@@ -1,7 +1,7 @@
 <!-- Executive Animated Header -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24,32,45&height=240&section=header&text=Surendra%20Chauhan&fontSize=48&fontAlignY=36&desc=DevOps%20%26%20DevSecOps%20Engineer%20%E2%80%A2%20Azure%20Cloud%20Architect&descFontSize=20&descAlignY=58&animation=twinkling&font=Outfit" width="100%" alt="Surendra Chauhan Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24,32,45&height=240&section=header&text=Surendra%20Chauhan&fontSize=48&fontAlignY=36&desc=DevOps%20%2F%20DevSecOps%20Engineer%20%E2%80%A2%20Azure%20Cloud%20Architect&descFontSize=20&descAlignY=58&animation=twinkling&font=Outfit" width="100%" alt="Surendra Chauhan Header Banner" />
 
   <br/>
 
