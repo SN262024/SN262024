@@ -1,17 +1,17 @@
 <!-- Executive Animated Header -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F294A,100:00D2FF&height=210&section=header&text=Surendra%20Chauhan&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20%26%20DevSecOps%20%7C%20Azure%20Cloud%20%26%20Senior%20Infrastructure%20Engineer&descSize=18&descAlignY=60&descColor=A78BFA&animation=twinkling&fontFamily=Outfit" width="100%" alt="Surendra Chauhan Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24,32,45&height=240&section=header&text=Surendra%20Chauhan&fontSize=48&fontAlignY=36&desc=DevOps%20%26%20DevSecOps%20Engineer%20%E2%80%A2%20Azure%20Cloud%20Architect&descFontSize=20&descAlignY=58&animation=twinkling&font=Outfit" width="100%" alt="Surendra Chauhan Header Banner" />
 
   <br/>
 
   <!-- Dual Animated Typing SVGs -->
   <a href="https://github.com/SN262024">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=1000&color=00D2FF&center=true&vCenter=true&width=860&lines=DevOps+%26+DevSecOps+Engineer;Azure+Cloud+%26+Senior+Infrastructure+Engineer;Multi-Region+Landing+Zones%2C+AKS+%26+Terraform+Architect" alt="Role Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&pause=1000&color=00D2FF&center=true&vCenter=true&random=false&width=820&lines=DevOps+%26+DevSecOps+Engineer;Azure+Cloud+%26+Senior+Infrastructure+Engineer;Multi-Region+Landing+Zones%2C+AKS+%26+Terraform+IaC" alt="Role Typing SVG" />
   </a>
   <br/>
   <a href="https://github.com/SN262024">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=Front+Door+Active%2FActive+(India+%26+USA)+%7C+WAF+AppGW+%7C+Hub-and-Spoke;Entra+ID+%26+PIM+%7C+Zero+Trust+(Sentinel%2C+Defender%2C+Bastion%2C+Key+Vault);Terraform+IaC+%7C+Azure+DevOps+YAML+%7C+AKS+%7C+BCDR+%26+FinOps+Optimization" alt="Focus Areas Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1500&color=A78BFA&center=true&vCenter=true&random=false&width=780&lines=Front+Door+Active%2FActive+(India+%26+USA)+%7C+WAF+AppGW;Zero+Trust+%7C+Sentinel%2C+Defender%2C+Bastion+%26+Key+Vault;Terraform+IaC+%7C+Azure+DevOps+YAML+%7C+AKS+%26+FinOps" alt="Focus Areas Typing SVG" />
   </a>
 
   <br/><br/>
@@ -47,60 +47,60 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
-## ðŸš€ Featured Enterprise Repositories & Architecture Projects
+## 🚀 Featured Enterprise Repositories & Architecture Projects
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>ðŸ›ï¸ <a href="https://github.com/SN262024/azure-caf-landing-zone-terraform">azure-caf-landing-zone-terraform</a></h3>
+      <h3>🏛️ <a href="https://github.com/SN262024/azure-caf-landing-zone-terraform">azure-caf-landing-zone-terraform</a></h3>
       <p><b>Modular Terraform IaC for CAF & Multi-Region 3-Tier HLD</b></p>
       <ul>
         <li>Management Groups, Azure Policy guardrails, and RBAC modules.</li>
         <li>Global <b>Azure Front Door</b> (India + USA Active/Active), <b>WAF Application Gateway</b>, Frontend/Backend/Database/Bastion Subnets, <b>Internal Load Balancer</b>, and <b>Key Vault</b>.</li>
         <li>Hub-and-Spoke VNet Peering, Azure Firewall, AKS, and HA VMs across <code>dev</code>, <code>uat</code>, and <code>prod</code>.</li>
       </ul>
-      <p><code>Terraform</code> Â· <code>Front Door</code> Â· <code>WAF AppGW</code> Â· <code>Hub-Spoke</code> Â· <code>AKS</code></p>
+      <p><code>Terraform</code> · <code>Front Door</code> · <code>WAF AppGW</code> · <code>Hub-Spoke</code> · <code>AKS</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>ðŸ” <a href="https://github.com/SN262024/azure-devsecops-yaml-pipelines">azure-devsecops-yaml-pipelines</a></h3>
+      <h3>🔐 <a href="https://github.com/SN262024/azure-devsecops-yaml-pipelines">azure-devsecops-yaml-pipelines</a></h3>
       <p><b>Multi-Stage DevSecOps YAML CI/CD Templates</b></p>
       <ul>
         <li>Reusable Azure DevOps YAML & GitHub Actions pipelines (<code>validate</code>, <code>security-scan</code>, <code>cost-estimation</code>, <code>apply</code>, <code>drift-detection</code>).</li>
         <li>Integrated SonarQube SAST/DAST, Trivy IaC scanning, and AKS rollout verification.</li>
         <li>Containerized <code>.NET</code> microservice Dockerfile, Deployment, and HPA manifests.</li>
       </ul>
-      <p><code>Azure DevOps</code> Â· <code>GitHub Actions</code> Â· <code>SonarQube</code> Â· <code>Trivy</code></p>
+      <p><code>Azure DevOps</code> · <code>GitHub Actions</code> · <code>SonarQube</code> · <code>Trivy</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>ðŸ§­ <a href="https://github.com/SN262024/azure-cloud-migration-blueprint">azure-cloud-migration-blueprint</a></h3>
+      <h3>🧭 <a href="https://github.com/SN262024/azure-cloud-migration-blueprint">azure-cloud-migration-blueprint</a></h3>
       <p><b>Enterprise Azure Migration & BCDR Blueprint</b></p>
       <ul>
         <li>Decision matrix covering VMs/VMSS, Web App/App Services, Functions, ACS/AKS, and PostgreSQL/SQL Server/MySQL.</li>
-        <li>Phased Wave 0â€“3 execution plan, pre/during/post-migration checklists, and cutover runbook.</li>
+        <li>Phased Wave 0–3 execution plan, pre/during/post-migration checklists, and cutover runbook.</li>
         <li><b>BCDR Runbook:</b> VM/DB/Storage backups, RTO/RPO, Active/Active India-USA failover testing, and health validators.</li>
       </ul>
-      <p><code>Migration</code> Â· <code>BCDR</code> Â· <code>RTO/RPO</code> Â· <code>Failover Testing</code></p>
+      <p><code>Migration</code> · <code>BCDR</code> · <code>RTO/RPO</code> · <code>Failover Testing</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>ðŸ“Š <a href="https://github.com/SN262024/azure-finops-observability-automation">azure-finops-observability-automation</a></h3>
+      <h3>📊 <a href="https://github.com/SN262024/azure-finops-observability-automation">azure-finops-observability-automation</a></h3>
       <p><b>FinOps Automation & Full-Stack Observability Suite</b></p>
       <ul>
         <li>PowerShell & Bash runbooks for idle resource discovery, VM right-sizing, and automated non-prod <b>shutdown schedules</b>.</li>
         <li>Azure Policy JSONs for cost tags, allowed VM SKUs, Spoke Public IP denial, and <b>Storage Hot/Cool</b> lifecycle tiering.</li>
         <li>Log Analytics, Application Insights, Prometheus/Grafana alerts, and Action Groups.</li>
       </ul>
-      <p><code>PowerShell</code> Â· <code>FinOps</code> Â· <code>Hot/Cool Tiering</code> Â· <code>Prometheus</code></p>
+      <p><code>PowerShell</code> · <code>FinOps</code> · <code>Hot/Cool Tiering</code> · <code>Prometheus</code></p>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A78BFA,50:00D2FF,100:0A1120&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
-## ðŸ§± Executive Summary & Architectural Pillars
+## 🧱 Executive Summary & Architectural Pillars
 
 Results-driven **DevOps, DevSecOps & Azure Cloud Infrastructure Engineer** with **9+ years of IT experience** (including **5+ years in Microsoft Azure, Terraform IaC, Azure DevOps, GitHub Actions, Docker, and Kubernetes / AKS**), specializing in multi-region enterprise Azure High-Level Designs (HLD).
 
@@ -127,7 +127,7 @@ Results-driven **DevOps, DevSecOps & Azure Cloud Infrastructure Engineer** with 
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
 ## 1. Multi-Region Active/Active 3-Tier HLD (India & USA)
 
@@ -168,11 +168,11 @@ graph TD
 - **Segmented 3-Tier Subnets:** Each region separates `Frontend Subnet`, `Backend Subnet` (fronted by an **Internal Load Balancer**), `Database Subnet`, and `Bastion Subnet`, each protected by dedicated **NSGs**.
 - **Zero-Exposure Admin Access:** Administrators access Backend and Database nodes strictly over TLS through **Azure Bastion**, while secrets and certificates are centralized in **Azure Key Vault**.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A78BFA,50:00D2FF,100:0A1120&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
 ## 2. Hierarchy Setup, Governance & IAM
 
-Enterprise foundation covering HLD **Domains 1â€“3**: Hierarchy Setup, Governance & Compliance, and Identity & Access Management (IAM).
+Enterprise foundation covering HLD **Domains 1–3**: Hierarchy Setup, Governance & Compliance, and Identity & Access Management (IAM).
 
 | HLD Domain | Architectural Components | Implementation Standard |
 | :--- | :--- | :--- |
@@ -180,7 +180,7 @@ Enterprise foundation covering HLD **Domains 1â€“3**: Hierarchy Setup, Gove
 | **2. Governance & Compliance** | Azure Policy, Built-in & Custom Policies and Initiatives | Policy-as-Code enforcing approved regions, cost tags, allowed VM SKUs, and diagnostic settings |
 | **3. Identity & Access (IAM)** | Entra ID Setup (Users, Groups), AD Sync, On-Prem AD Setup, RBAC, MFA, PIM Role | Hybrid identity sync, mandatory MFA, least-privilege RBAC, and just-in-time Privileged Identity Management (PIM) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
 ## 3. Hub-and-Spoke Networking & Zero Trust Security
 
@@ -201,7 +201,7 @@ flowchart LR
 - **Networking Setup:** Hub-and-Spoke Networking Model (`Hub VNets`, `Spoke VNets`, `VNet Peering`), `VPN Gateway (Site2Site)`, `ExpressRoute`, `Application Gateway`, `Azure Front Door`, `Internal Load Balancers`, and `Traffic Managers`.
 - **Zero Trust Security Architecture:** `Application Gateway with WAF`, `Azure Firewalls`, `NSG` & `ASG` (Application Security Groups), `Azure Bastion`, `Azure Key Vault` & `SSL`, `Microsoft Sentinel`, `Microsoft Defender for Cloud`, `Private Endpoints`, and `Managed Identity`.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A78BFA,50:00D2FF,100:0A1120&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
 ## 4. Compute, Database & Storage Workloads
 
@@ -212,7 +212,7 @@ Platform engineering across IaaS, PaaS, Containers, and Managed Databases coveri
 | **5. Compute Workload** | `VM`, `VMSS`, `Web App`, `App Services`, `Azure Functions`, `ACS`, `AKS` | Custom VM images with Availability Sets/Zones, Dockerized `.NET` microservices on AKS with HPA autoscaling, and PaaS Web Apps |
 | **6. Database & Storage** | `PostgreSQL`, `SQL Server`, `MySQL`, `Storage Accounts` | Isolated Database Subnets / Private Endpoints, Managed Identities, encrypted backups, and lifecycle-tiered Storage Accounts |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
 ## 5. DevSecOps CI/CD & Career Delivery Track
 
@@ -237,12 +237,12 @@ sequenceDiagram
 
 | Experience Timeline | Role & Organization | Key Architecture & Operations Delivered |
 | :--- | :--- | :--- |
-| **Oct 2021 â€“ July 2025** | **DevOps Engineer** â€” Reliance Industries Limited | Azure CAF Landing Zones, Hub-and-Spoke VNet Peering, NSGs, Azure Firewall, Terraform IaC, Docker & AKS `.NET` microservices, Azure DevOps YAML CI/CD, Prometheus/Grafana/Azure Monitor, Agile Azure Boards |
-| **Mar 2018 â€“ Sept 2021** | **Jr. DevOps Engineer** â€” Kutumbh Care Pvt. Ltd. | Terraform & Git Azure automation, Azure VM & VNet/Subnet architecture, RBAC/NSG/Firewall security, monitoring & cost right-sizing |
-| **Aug 2017 â€“ Apr 2018** | **Cloud Engineer** â€” Evolve Technologies & Services | Azure VMs with Availability Sets & Zones, OS-disk & custom VM image provisioning, multi-NIC & data disks, Azure Metrics & Action Groups |
-| **Oct 2015 â€“ Aug 2017** | **System Administrator** â€” Kutumbh Care Pvt. Ltd. | Production Linux billing & management systems, leased line network commissioning, Remedy service ticket & operational continuity |
+| **Oct 2021 – July 2025** | **DevOps Engineer** — Reliance Industries Limited | Azure CAF Landing Zones, Hub-and-Spoke VNet Peering, NSGs, Azure Firewall, Terraform IaC, Docker & AKS `.NET` microservices, Azure DevOps YAML CI/CD, Prometheus/Grafana/Azure Monitor, Agile Azure Boards |
+| **Mar 2018 – Sept 2021** | **Jr. DevOps Engineer** — Kutumbh Care Pvt. Ltd. | Terraform & Git Azure automation, Azure VM & VNet/Subnet architecture, RBAC/NSG/Firewall security, monitoring & cost right-sizing |
+| **Aug 2017 – Apr 2018** | **Cloud Engineer** — Evolve Technologies & Services | Azure VMs with Availability Sets & Zones, OS-disk & custom VM image provisioning, multi-NIC & data disks, Azure Metrics & Action Groups |
+| **Oct 2015 – Aug 2017** | **System Administrator** — Kutumbh Care Pvt. Ltd. | Production Linux billing & management systems, leased line network commissioning, Remedy service ticket & operational continuity |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A78BFA,50:00D2FF,100:0A1120&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
 ## 6. Monitoring, Backup, DR & Cost Optimization (FinOps)
 
@@ -263,9 +263,9 @@ flowchart LR
 | **Disaster Recovery** | `RTO / RPO` SLA alignment, `Active/Active` (India & USA Front Door) & `Active/Passive` topologies, scheduled `Failover Testing` |
 | **Cost Optimization (FinOps)** | Identify oversized VMs/clusters & reduce, non-prod `Shutdown Schedules`, `Right Sizing`, and `Storage Hot & Cool` tiering decisions |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
-## ðŸ› ï¸ Toolchain & Technology Matrix
+## 🛠️ Toolchain & Technology Matrix
 
 | Domain | Technologies & Platforms |
 | :--- | :--- |
@@ -275,9 +275,9 @@ flowchart LR
 | **CI/CD & DevSecOps** | ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube_SAST%2FDAST-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![Git](https://img.shields.io/badge/Git_%26_Azure_Repos-F05032?style=flat-square&logo=git&logoColor=white) |
 | **Observability & Scripting** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Azure Monitor](https://img.shields.io/badge/Azure_Monitor_%7C_Log_Analytics_%7C_App_Insights-0078D4?style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell_%26_Bash-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A78BFA,50:00D2FF,100:0A1120&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
 
-## ðŸ“ˆ Live GitHub Analytics
+## 📈 Live GitHub Analytics
 
 <div align="center">
 
@@ -309,4 +309,4 @@ flowchart LR
 </div>
 
 <!-- Waving Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,50:0F294A,100:0A1120&height=110&section=footer&text=B.Tech%20CSE%20%E2%80%A2%20Pune%2C%20India%20%E2%80%A2%20Multi-Region%20Azure%20%26%20DevSecOps%20Architecture&fontSize=15&fontColor=E2E8F0&fontAlignY=72&animation=twinkling" width="100%" alt="Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24,32,45&height=100&section=footer" width="100%" alt="Footer Banner" />
